@@ -23,7 +23,7 @@
 <ul>
 <li>the name, Bluetooth address and encryption key of your Victron device, which you copy from VictronConnect;</li>
 <li>the names of your Voltocol units and their settings (alert levels, times and similar);</li>
-<li>the WiFi network names and passwords you enter so that a Voltocol unit can connect, which the app sends to the unit over Bluetooth;</li>
+<li>the WiFi network names and passwords you enter so that a Voltocol unit can connect, which the app sends to the unit over Bluetooth. The app also lists nearby WiFi networks so that you can choose one; these names are shown only to you and are not kept or sent anywhere unless you save one;</li>
 <li>your alert code (the topic name used with ntfy) and, if you use one, an ntfy access token;</li>
 <li>whether you chose to share error reports (see below).</li>
 </ul>
@@ -42,6 +42,7 @@
 <h2>Alerts and ntfy</h2>
 <p>Alerts are delivered with <a href="https://ntfy.sh">ntfy</a>, a separate service that I do not run. The app, or the Voltocol unit, posts short messages (for example, "battery low, 12.3 V") to your alert code on ntfy.sh. The ntfy app on your phone receives them.</p>
 <p>Please note that on ntfy.sh anyone who knows an alert code can read the messages sent to it. Treat your alert code like a password and do not share it. ntfy has its own privacy policy, which applies to messages once they reach it.</p>
+<p>If you enter an ntfy access token, the app sends it to ntfy.sh when it reads or posts alerts, and sends it to your Voltocol unit over Bluetooth so the unit can post with it.</p>
 </section>
 <section>
 <h2>Error reports (optional)</h2>
