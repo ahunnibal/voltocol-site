@@ -9,7 +9,7 @@
 <body>
 <header>
 <h1>Voltocol privacy policy</h1>
-<p>Last updated: 21 December 2026</p>
+<p>Last updated: 24 December 2026</p>
 </header>
 <main>
 <section>
@@ -43,6 +43,7 @@
 <h2>Alerts and ntfy</h2>
 <p>Alerts are delivered with <a href="https://ntfy.sh">ntfy</a>, a separate service that I do not run. The app, or the Voltocol unit, posts short messages (for example, "battery low, 12.3 V") to your alert code on ntfy.sh. The ntfy app on your phone receives them.</p>
 <p>Please note that on ntfy.sh anyone who knows an alert code can read the messages sent to it. Treat your alert code like a password and do not share it. ntfy has its own privacy policy, which applies to messages once they reach it.</p>
+<p>In the demo, the last six characters of the alert code are made by a one-way scramble of an identifier that Android gives this app on your phone, so the demo always has the same code on your phone. The identifier itself is never sent or shown, and it cannot be worked out from the code.</p>
 <p>If you enter an ntfy access token, the app sends it to ntfy.sh when it reads or posts alerts, and sends it to your Voltocol unit over Bluetooth so the unit can post with it.</p>
 </section>
 <section>
